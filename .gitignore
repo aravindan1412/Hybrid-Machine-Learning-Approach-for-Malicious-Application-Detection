@@ -6,3 +6,9 @@ __pycache__/
 *.pyd
 .ipynb_checkpoints/
 target/
+
+secret_scanner/
+secret_scanner.egg-info/
+setup.py
+requirements.txt
+
