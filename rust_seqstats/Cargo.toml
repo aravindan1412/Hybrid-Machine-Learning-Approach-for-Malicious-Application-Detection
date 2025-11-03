@@ -1,0 +1,17 @@
+[package]
+name = "seqstats"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "seqstats"
+crate-type = ["cdylib"]
+
+[dependencies]
+numpy = "0.21"
+pyo3 = { version = "0.21", features = ["extension-module"] }
+ndarray = "0.15"
+rustfft = "6"
+num-complex = "0.4"
+
+

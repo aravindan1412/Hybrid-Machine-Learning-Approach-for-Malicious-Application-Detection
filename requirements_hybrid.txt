@@ -1,0 +1,13 @@
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.2
+xgboost>=2.0
+lightgbm>=4.3
+tensorflow>=2.14
+scipy>=1.10
+typing-extensions>=4.8
+tf2onnx>=1.16
+skl2onnx>=1.17
+onnxruntime>=1.19
+onnxmltools>=1.13
+

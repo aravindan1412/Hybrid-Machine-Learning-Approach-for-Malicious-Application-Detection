@@ -1,0 +1,2 @@
+[console_scripts]
+secret-scanner = secret_scanner.cli:main
